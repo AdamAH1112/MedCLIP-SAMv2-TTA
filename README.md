@@ -2,6 +2,12 @@
 
 This repo is the implementation for the ELEC 2262 project: Impact of Test-Time Augmentation on MedCLIP-SAMv2. The original README instructions are below.
 
+The project assess the performance of Test-Time augmentation on the zero shot pipeline, for breast and brain tumors. 4 new zero-shot scripts are created. For both breast and brain tumors, the impact of combining the augmented saliency maps or the augmented binary masks is measured.
+
+For each case, different types of augmentation and combinations are computed, using the parameter_search scripts.
+
+All the additional code is in the `TTA/` directory, and it also contains the metrics for each runs.
+
 ## Collab Demo:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FredMartin123/MedCLIP-SAMv2-TTA/blob/main/collab_demo.ipynb)

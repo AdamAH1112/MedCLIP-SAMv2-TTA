@@ -3,7 +3,13 @@ data/
 segment-anything/sam_checkpoints/
 saliency_maps/model/pytorch_model.bin
 
-# zero-shot pipeline outputs
 saliency_map_outputs/
 coarse_outputs/
 sam_outputs/
+TTA/**/coarse/
+TTA/**/coarse_avg/
+TTA/**/saliency/
+TTA/**/saliency_avg/
+TTA/**/sam
+TTA/**/TTA_images
+TTA/**/*.log

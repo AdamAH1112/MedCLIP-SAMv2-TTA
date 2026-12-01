@@ -1,0 +1,5 @@
+bash TTA/parameter_search_breast_tumors_saliency.sh data/breast_tumors
+bash TTA/parameter_search_breast_tumors_binary.sh data/breast_tumors
+
+bash TTA/parameter_search_brain_tumors_saliency.sh data/brain_tumors
+bash TTA/parameter_search_brain_tumors_binary.sh data/brain_tumors
