@@ -102,6 +102,10 @@ def _build_sam(
     sam.eval()
     if checkpoint is not None:
         with open(checkpoint, "rb") as f:
-            state_dict = torch.load(f, weights_only=True)
+            try:
+                state_dict = torch.load(f, weights_only=True)
+            except TypeError: # error with weights_only=True with some torch version
+                f.seek(0) # reset file reading position
+                state_dict = torch.load(f)
         sam.load_state_dict(state_dict)
     return sam

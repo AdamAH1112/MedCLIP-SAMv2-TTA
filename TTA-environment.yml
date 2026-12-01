@@ -233,7 +233,7 @@ dependencies:
   - zstd=1.5.2=ha95c52a_0
   - pip:
       - beautifulsoup4==4.15.0
-      - clip==1.0
+      - git+https://github.com/openai/CLIP.git
       - contourpy==1.3.0
       - filelock==3.19.1
       - fsspec==2025.10.0
@@ -247,7 +247,7 @@ dependencies:
       - open-clip-torch==2.23.0
       - opencv-python==4.11.0.86
       - protobuf==6.33.6
-      - pydensecrf==1.0
+      - git+https://github.com/lucasb-eyer/pydensecrf.git
       - safetensors==0.7.0
       - sentencepiece==0.2.2
       - simpleitk==2.5.7
