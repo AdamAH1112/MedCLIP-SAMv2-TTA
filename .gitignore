@@ -1,0 +1,9 @@
+# datasets and model weights
+data/
+segment-anything/sam_checkpoints/
+saliency_maps/model/pytorch_model.bin
+
+# zero-shot pipeline outputs
+saliency_map_outputs/
+coarse_outputs/
+sam_outputs/

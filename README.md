@@ -1,3 +1,15 @@
+# ELEC 2262 - Impact of Test-Time Augmentation on MedCLIP-SAMv2
+
+This repo is the implementation for the ELEC 2262 project: Impact of Test-Time Augmentation on MedCLIP-SAMv2. The original README instructions are below.
+
+## Collab Demo:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FredMartin123/MedCLIP-SAMv2-TTA/blob/main/collab_demo.ipynb)
+
+## Installation 
+The `install.sh` should be sufficient to install the dependencies on a linux machine. Otherwise, create a conda environment with the `TTA-environment.yml` file, and follow the instructions below to get the dataset and model weights. 
+
+
 # MedCLIP-SAMv2: Towards Universal Text-Driven Medical Image Segmentation
 
 **[Health-X Lab](http://www.healthx-lab.ca/)** | **[IMPACT Lab](https://users.encs.concordia.ca/~impact/)** 
