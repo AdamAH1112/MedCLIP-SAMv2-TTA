@@ -1,0 +1,8 @@
+run                  DSC          NSD          transforms
+run_vanilla          0.8339592920353982 0.8783601769911504 identity
+run_rot5             0.7918389380530974 0.8335743362831858 identity rot_+5 rot_-5
+run_rot10            0.7909061946902655 0.8320123893805309 identity rot_+10 rot_-10
+run_scale_95_105     0.7871504424778761 0.8285256637168144 identity scale_0.95 scale_1.05
+run_flip             0.7765407079646017 0.8210327433628318 identity flip_h
+run_scale_90_110     0.7702486725663715 0.810987610619469 identity scale_0.9 scale_1.1
+run_all              0.7685929203539823 0.8112256637168141 identity flip_h rot_+5 rot_-5 scale_0.95 scale_1.05

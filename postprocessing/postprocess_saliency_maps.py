@@ -1,6 +1,5 @@
 import numpy as np
 import cv2
-lazy import pydensecrf.densecrf as dcrf
 import os
 import argparse
 from sklearn.cluster import KMeans
@@ -12,6 +11,7 @@ def sigmoid(x):
     return 1 / (1 + np.exp(-x))
 
 def postprocess_crf(args):
+    import pydensecrf.densecrf as dcrf
     files = os.listdir(args.sal_path)
 
     if (not os.path.exists(args.output_path)):
