@@ -247,7 +247,6 @@ dependencies:
       - open-clip-torch==2.23.0
       - opencv-python==4.11.0.86
       - protobuf==6.33.6
-      - git+https://github.com/lucasb-eyer/pydensecrf.git
       - safetensors==0.7.0
       - sentencepiece==0.2.2
       - simpleitk==2.5.7
